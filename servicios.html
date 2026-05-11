@@ -1,0 +1,186 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Palmito</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <link rel="stylesheet" href="CSS/font/flaticon.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="querys.css">
+</head>
+<body class="rooms">
+  <header class="site-header">
+    <div class="hero-shell">
+      <div class="booking-box">
+        <div class="booking-item">
+          <small>Check-in</small>
+          <input type="text" class="datepicker" id="checkin">
+        </div>
+
+        <div class="booking-item">
+          <small>Check-out</small>
+          <input type="text" class="datepicker" id="checkout">
+        </div>
+
+        <div class="booking-item icon-only">
+          <span>HABITACIÓN</span>
+          <i class="material-icons">hotel</i>
+        </div>
+
+        <div class="booking-item">
+          <span>CÓDIGO PROMO</span>
+          <input type="text" placeholder="">
+        </div>
+
+        <a href="reserva.html" class="booking-btn">RESERVAR</a>
+      </div>
+
+      <div class="top-bar">
+        <a class="brand" href="index.html" aria-label="Palmito">
+          <img src="CSS/img/logotipo.jpeg" alt="Palmito">
+          <span class="brand-text">HOTEL Y RESORT</span>
+        </a>
+        
+        <div class="nav-tools" id="site-navigation">
+    
+          <nav class="site-menu" aria-label="Navegación principal">
+            <a class="active" href="index.html">Inicio</a>
+            <a href="habitaciones.html">Habitaciones</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+          </nav>
+
+          <div class="top-actions">
+
+            <a class="menu-toggle sidenav-trigger" href="#!" data-target="mobile-nav">
+              <span class="material-icons">menu</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+      <ul class="sidenav site-sidenav" id="mobile-nav">
+        <li class="sidenav-brand">
+          <a class="brand" href="index.html" aria-label="Palmito">
+            <img src="CSS/img/logotipo.jpeg" alt="Palmito">
+          </a>
+        </li>
+        <li><a class="active" href="index.html">Inicio</a></li>
+        <li><a href="habitaciones.html">Habitaciones</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+
+        <li class="divider" tabindex="-1"></li>
+      </ul>
+    
+  </header>
+
+  <a class="whatsapp-float" href="https://wa.me/51913391045" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <i class="flaticon-003-whatsapp" aria-hidden="true"></i>
+  </a>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script src="main.js"></script>
+
+<section class="services-section">
+  <h1 class="services-title">SERVICIOS</h1>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="CSS/img/yacuzzi.jpeg" alt="Jacuzzi">
+      <h3>Jacuzzi</h3>
+      <p>Disfruta de un espacio cómodo y relajante pensado para tu descanso.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="CSS/img/aire.acondicionado.jpeg" alt="Aire acondicionado">
+      <h3>Aire acondicionado</h3>
+      <p>Ambientes frescos y confortables para una estadía agradable.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="CSS/img/televisor.jpeg" alt="Televisión">
+      <h3>TV con cable</h3>
+      <p>Habitaciones equipadas para tu entretenimiento y comodidad.</p>
+    </div>
+
+    <div class="service-card">
+      <img src="CSS/img/minibar.jpeg" alt="Minibar">
+      <h3>Minibar</h3>
+      <p>Detalles pensados para hacer tu estadía más placentera.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section location-section">
+  <div class="container center">
+    <h4 class="location-title">UBICACION</h4>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3897.897360859316!2d-73.94522222535996!3d-12.32269484709887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x910d1d57f2e238ad%3A0xc31bb0677270b185!2sLA%20CASSONA!5e0!3m2!1ses!2spe!4v1778028228106!5m2!1ses!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<footer class="site-footer">
+
+  <!-- FRANJA DORADA -->
+  <div class="footer-top">
+    <div class="footer-container">
+
+      <!-- IZQUIERDA -->
+      <div class="footer-col">
+        <h6>SÍGUENOS</h6>
+
+        <div class="social">
+          <i class="flaticon-001-facebook"></i>
+          <span>Facebook</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-011-instagram"></i>
+          <span>Instagram</span>
+        </div>
+
+        <div class="social">
+          <i class="flaticon-008-youtube"></i>
+          <span>YouTube</span>
+        </div>
+      </div>
+
+      <!-- CENTRO -->
+      <div class="footer-col center">
+        <h6>SOBRE NOSOTROS</h6>
+        <p>Política de privacidad</p>
+        <p class="book">
+          <i class="material-icons">menu_book</i>
+          Libro de reclamaciones
+        </p>
+      </div>
+
+      <!-- DERECHA -->
+      <div class="footer-col right">
+        <h6>CONTÁCTANOS</h6>
+        <p>+51 913 391 045</p>
+        <p>abcd@gmail.com</p>
+        <p>Jr. Ayacucho s/n Mz. D-3 Lt. 14</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FRANJA NEGRA -->
+  <div class="footer-bottom">
+    <p>
+      © 2026 Hotel Palmito. Todos los derechos reservados.
+    </p>
+  </div>
+
+</footer>
+
+</body>
+</html>
